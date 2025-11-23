@@ -1,0 +1,12 @@
+# Coupon Management System
+
+A simple HTTP service that allows:
+- Creating coupons with eligibility rules
+- Finding the best applicable coupon for a given user + cart
+
+## Tech Stack
+- Node.js
+- Express.js
+- In-memory storage (no DB required)
+
+## How to Run
